@@ -1,0 +1,81 @@
+<p align="center"><img width="500" alt="character_flow" src="https://user-images.githubusercontent.com/56082290/72444351-2acbea00-37b0-11ea-88df-575e5df50523.png"></p>
+
+<p align="justify">The character list is used to keep track of fictional characters several of their features, for example, species, gender, and ethnicity. To make sure you do not forget to add characters to the file, it is good practice to enter the data while annotating your book. The file consists of twelve table headings which each correspond to a feature:</p>
+
+<p style="font-size:70%;"><table style="width:100%"><tr><th><a href="#id">id</a></th><th><a href="#full">full name</a></th><th><a href="#indi">individual/ group</a></th><th><a href="#spec">species</a></th><th><a href="#gen">gender</a></th><th><a href="#eth">ethnicity</a></th><th><a href="#relat">relation to protagonist 1</a></th><th><a href="#relat">relation to protagonist 2</a></th><th><a href="#age">age</a></th><th><a href="#age">life stage</a></th><th><a href="#cert">certainty</a></th><th><a href="#note">notes</a></th></tr></table></p>
+
+<h2 id="setup">Setting up your file</h2>
+<p align="justify">Change the name of the Excel file 'CAFYRcharacterlist.xlsx' to match the name of your annotation file (format: AUTHOR_title_year).</p>
+e.g. ROWLING_harrypotterandthephilosophersstone_1997.xlsx or VANLEEUWEN_iep_1996.xlsx
+
+<h2 id="data">Entering data</h2>
+
+<p align="justify">Each column (apart from the first, 'id') should only be filled in when the information is clearly stated in the text. Each feature can be filled out as 'not mentioned' in case the information is not given or if you are not sure about something. Note that some of the information will not be available to you the first time a character appears in the text and that you may have to come back to the list to update it.</p>
+<p align="justify">If you come across a character that belongs in a category that is not listed in the drop-down menu but you think it is relevant to be more specific in light of the research, please consult the "PI":https://github.com/lgeybels/CAFYR-wiki/wiki/About/ or "PhD1":https://github.com/lgeybels/CAFYR-wiki/wiki/About/.</p>
+
+<h3 id="id">id</h3>
+<p align="justify">When a character appears for the first time, as either a speaker or a subject, create an id in the first column. The id consists of only one string, all <strong>lower case</strong>, <strong>without whitespaces</strong>: in the case of an individual character this is preferably the name by which the character is best known. This will also be the id with which you tag this character in the text. It can be:</p>
+* The character’s first name (e.g. harry, dudley)
+* The character’s last name (e.g. dumbledore). Be careful: if you choose a character’s last name, make sure it can be distinguished from other characters (e.g. do not use “weasley” for Ron’s father, but “mrweasley” or “arthur”).
+* A group name (e.g. students). Use this in case the character you want to add is a group. Keep in mind that not all groups are worth tagging; when the composition of a group is very diverse (including more than one life stage, e.g. a family) you can disregard it. When the group has a specific age range (e.g. students) it is relevant to our research.
+* One of the options above + age (e.g. harry10). In case the age of the character changes in the narrative you should use this id-format together with creating various entries for that character in the character list. For example, in Harry Potter and the Philosopher’s Stone, Harry appears as a one-year-old child, a ten-year-old boy, an 11-year-old boy, and an adolescent. We create four id’s for Harry: harry1, harry10, harry11, harryadolescent. See the <a href="#model">age model</a> for available options.
+
+<p align="justify">After compiling the entire character list of your annotated book, sort the columns alphabetically according to id. Do this by selecting a random cell containing an id and then using the ‘Sort A-Z’ function in Excel.</p>
+
+<h3 id="full">full name</h3>
+<p align="justify">The character’s full name, first and last name capitalized, belongs in the second column. If the full name of the character is not stated, leave this cell open.</p>
+
+<h3 id="indi">individual/group</h3>
+<p align="justify">This column is formatted as a drop-down menu from which you can choose 'individual' or 'group'. In the case of a group, specify the common features in the following cells and put the rest down as 'other'.</p>
+
+<h3 id="spec">species</h3>
+<p align="justify">This column is formatted as a drop-down menu from which you can choose 'human', 'animal', 'animated object' or 'other'.
+Animals should only be tagged when they are anthropomorphized in the story. We use a simplified version of the age model to determine the age of such a character (check the <a href="#model">age model</a>)</p>
+
+<h3 id="gen">gender</h3>
+<p align="justify">This column is formatted as a drop-down menu from which you can choose 'male', 'female', 'other' or 'not mentioned'.</p>
+
+<h3 id="eth">ethnicity</h3>
+<p align="justify">This column is formatted as a drop-down menu from which you can choose 'white', 'black', 'asian', 'native american', 'north african', 'biracial', 'other', 'n/a' or 'not mentioned'. The category 'n/a' (not applicable) is used when the character is an animal, animated object or other and no ethnicity is specified.</p>
+
+<h3 id="relat">relation to protagonist</h3>
+<p align="justify">These columns are formatted as drop-down menus from which you can choose 'protagonist', 'adversary', 'family', 'parent', 'sibling', 'child', 'friend', 'helper', 'teacher', 'ambivalent', 'other' or 'none'. As there can be only one protagonist, you might have to select one character as main protagonist when your story features multiple protagonists. The column 'relation to protagonist 2' is optional.</p>
+
+<h3 id="age">age and life stage</h3>
+<p align="justify">Age and life stage are special cases; a character may grow older in the course of the story, and/or the narrative may contain flashbacks or flash-forwards that involve a shift in age. Since age is central to the project, we want to trace it as precisely as possible.</p>
+
+<p align="justify">For each entry of each character (in case of a change of age in the book) you should <strong>either</strong> specify its numerical age (0-100) <strong>or</strong> its life stage. The column life stage is formatted as a drop-down menu from which you can choose the correct life stage (see the age model below for available options).</p>
+
+<table style="width:100%"><tr><td><h4 id="model">Age model</h4>
+<p align="justify">Numerical ages will not be specified for all the characters. To make sure that we annotate vaguer descriptions consistently, we all follow the same age model for annotating characters’ ages. Make sure to be alert for shifts in a character’s age, because of time lapses or the progression of time. Life stages can be divided in different ways and linked to various numerical ages. To be consistent here, we use the following model, based on Lorraine Green and Thomas Armstrong.</p>
+* unborn
+* infant: ages 0 to 2
+* child: ages 3 to 11
+** earlychild: ages 3 to 5
+** middlechild: ages 6 to 8
+** latechild: ages 9 to 11
+* adolescent: ages 12 to 19
+* adult: ages 20 and above
+** earlyadult: ages 20 to 39
+*** twenties: ages 20 to 29
+*** thirties: ages 30 to 39
+** middleadult: ages 40 to 59
+*** forties: ages 40 to 49
+*** fifties: ages 50 to 59
+** oldadult: ages 60 to 79
+*** sixties: ages 60 to 69
+*** seventies: ages 70 to 79
+** deepoldadult: ages 80 to 100
+*** eighties: ages 80 to 89
+*** nineties: ages 90 to 100
+
+<p align="justify"><strong>Note</strong>: it is possible that a character is referred to in a very general way (e.g. “He has <i>always</i> been mum’s favorite.” “When <i>my</i> father was 10 years old.”) In this case you can use an ageless version of the character to which you assign the life stage 'ageless').
+<strong>Note</strong>: animal characters should only be tagged when they are anthropomorphized in the story. To determine their age you can only choose from the following life stages: 'unborn', 'infant', 'child', 'adult' and 'oldadult'.</p></td></tr></table>
+
+<h3 id="cert">certainty</h3>
+<p align="justify">This column is formatted as a drop-down menu from which you can choose the certainty with which you assigned the numerical age or life stage to the character. There are two possible levels:
+* high: when age or life stage is explicitly mentioned
+* medium: when you state the average of a limited range (e.g. when it is mentioned that a character very recently graduated from secondary school, he or she is between 17 and 19 years of age, so you tag this as age=”18” with a medium certainty) <strong>or</strong> when you take an educated guess towards a life stage (e.g. characters with a profession are assumed to be adults)</p>
+
+<h3 id="note">notes</h3>
+<p align="justify">The last column, titled ‘notes’, is a free cell in which to write down your thought process when assigning a numerical age or life stage. For example, when a character’s birthday is mentioned, create a new entry with a unique id and add a note along the lines of “11th birthday mentioned”. </p>
