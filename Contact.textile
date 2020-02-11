@@ -18,7 +18,7 @@ If you wish to contribute to the project or have any remarks, please contact <a 
 <p align="justify">As the Second Post-Doctoral Researcher, Frauke [...]</p>
 -->
 
-<h3 id="phd1" align="center">Lindsey Geybels - <abbr title="First Doctoral Researcher"><span class="caps">PhD1</span></abbr></h3>
+<h3 align="center"><a name="pdh1">Lindsey Geybels - <abbr title="First Doctoral Researcher"><span class="caps">PhD1</span></abbr></a></h3>
 <p align="center"><img width="150" alt="author-sign" src="https://user-images.githubusercontent.com/56082290/72727364-06468800-3b8b-11ea-8d8e-e5d0dcf46390.png"></p>
 <p align="justify">"Lindsey Geybels":https://www.uantwerpen.be/en/staff/lindsey-geybels/ is a PhD student at the University of Antwerp and part of the ERC-funded project Constructing Age For Young Readers led by Vanessa Joosen. Her research focuses on the influence that the age of the intended reader has on the construction of age in fiction for children and young adults. For this study, she uses digital tools to look into the work of crosswriters.</p><p align="justify">As the First Doctoral Researcher, Lindsey is in charge of developing and maintaining the annotation manual used by team members and contributors to the project. Together with the RA, she converts the primary corpus to standardised digital texts and, in a later stage, pre-annotated documents. She encodes metadata and primary text of a part of the corpus and aids PD1 in conducting collocation and quantitative analyses. In the last stage of the CAFYR project, she will conduct qualitative analyses of selected primary titles.</p>
 
