@@ -1,0 +1,23 @@
+On this page, you will find an overview of commonly made mistakes while annotating a text. Take your time to read through them before starting your own assignment.
+At the bottom of the page you can find a link to an online <a href="#quiz">quiz</a> to test your insight into the material.
+
+<h2>Common mistakes</h2>
+
+<h3>Ids</h3>
+* <p>ids with whitespace and/or capitalized</p><p align="justify">Make sure all character ids consist of only one string without any capital letters (in the text as well as in the character list).</p>NOT: <pre><code><rs ref="mr weasley"></code></pre>BUT: <pre><code><rs ref="mrweasley"></code></pre>NOT: <pre><code><rs ref="Mafalda"></code></pre>BUT: <pre><code><rs ref="mafalda"></code></pre>
+* <p>ids for age-diverse groups</p><p align="justify">Because we want to be as specific as possible when assigning age to characters, try to break down age-diverse groups into smaller, more distinct groups.</p>NOT: <pre><code>first- and last-year <rs ref="students">students</rs></code></pre>BUT: <pre><code>first- and last-year <rs ref="firststudents laststudents">students</rs></code></pre>
+
+<h3>Speech-tags</h3>
+* <p>no end tag for reported speech</p><p align="justify">Pay close attention to end-tags when annotating reported speech; remember to mark the end of the reported passage.</p>NOT: <pre><code><said direct="false"><rs ref="suzie">She</rs> told <rs ref="jack">him</rs> that <said ana="#reported" who="suzie"><rs ref="suzie">she</rs> wants a puppy but he shook his head.</said></code></pre>BUT: <pre><code><said direct="false"><rs ref="suzie">She</rs> told <rs ref="jack">him</rs> that <said ana="#reported" who="suzie"><rs ref="suzie">she</rs> wants a puppy</said> but he shook his head.</said></code></pre>
+* <p>removing who-attribute or said-tag when the speaker is unknown</p><p align="justify">When the identity of the speaker is stated and cannot be deduced from the text, do not remove the who-attribute or entire said-tag. In most cases at least one of the features recorded in the character list will be known. Use generic ids such as 'boy1', 'unknown2' or 'oldwoman3'. If the unknown speaker is one of multiple known characters, create a generic id and fill out the common features in the character list.</p>NOT: <pre><code><said direct="false">One of <rs ref="harry ron hermione">them</rs> exclaimed:</said><said direct="true">"I hate exams!"</said></code></pre>NOT: <pre><code><said direct="false">One of <rs ref="harry ron hermione">them</rs> exclaimed: "I hate exams!"</said></code></pre>BUT: <pre><code><said direct="false">One of <rs ref="harry ron hermione">them</rs> exclaimed:</said><said direct="true" who="oneoftrio">"I hate exams!"</said></code></pre>
+
+<h3>Metareflections</h3>
+
+<h3>Character references</h3>
+* <p>relation in rs-tag</p><p align="justify">Do not include possessive pronouns in the rs-tag of a different character.</p>NOT: <pre><code><rs ref="petunia"><rs ref="harry">His</rs> aunt</rs></code></pre>BUT: <pre><code><rs ref="harry">His</rs> <rs ref="petunia">aunt</rs></code></pre>
+* <p>articles in rs-tags</p><p align="justify">Do not include articles (the, a, an) or similar words (some, all, etc.) in the tag-text.</p>NOT: <pre><code><rs ref="students">the students</rs></code></pre>BUT: <pre><code>the <rs ref="students">students</rs></code></pre>
+* <p>suffix 's in rs-tag</p><p align="justify">Include the suffix 's in the tag when it expresses a possession, not when it is an abbreviation of 'is' or 'has'.</p>NOT: <pre><code><rs ref="george">George</rs>'s ear</code></pre>BUT: <pre><code><rs ref="george">George's</rs> ear</code></pre>
+* <p>character description in rs-tag</p><p align="justify">Limit the tag-text to as little words as possible. The description of a character is not considere to be a reference to that character.</p>NOT: <pre><code><rs ref="colin">the kid with the camera</rs></code></pre>BUT: <pre><code>the <rs ref="colin">kid</rs> with the camera</code></pre>
+* <p>adjectives in rs-tags</p><p align="justify">Adjectives are not a part of the reference to a character. These words will be linked to the character with different digital tools.</p>NOT: <pre><code><rs ref="kreacher">old elf</rs></code></pre>BUT: <pre><code>old <rs ref="kreacher">elf</rs></code></pre>
+
+<h2 id="quiz">Quiz</h2>
