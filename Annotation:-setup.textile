@@ -1,0 +1,33 @@
+<p align="center"><img width="500" alt="manual_flow" src="https://user-images.githubusercontent.com/56082290/72443245-40d8ab00-37ae-11ea-8ce0-abb61524d659.png"></p>
+
+To get started, you need a device on which you can install a program and open Excel and Word documents.
+
+# <a href="#docs">List of documents</a>
+# <a href="#oxygen">Oxygen XML Editor</a>
+
+<h2 id="docs">List of documents</h2>
+This is a list of the documents you receive at the start of your annotation assignment:
+* *annotation file* (.xml): contains the header and the text of the book you will be annotating, the name of this file is formatted as follows: AUTHOR_title_year.xml (e.g. PULLMAN_northernlights_1995.xml)
+* *character list* (.xlsx): empty apart from a table heading
+* *schema* (.rng): contains all rules your annotated file should adhere to
+* *logbook* (.docx): a questionnaire to fill out during or after the annotation process
+* *corpus file* (.xlsx): an overview of the CAFYR corpus that includes information needed to fill in the header
+* optional: *original text* (.txt or .pdf): a plain text or pdf version of the book you will be annotating
+* optional: *tester script* (.py): a python script interns and team members use to check their finished annotation for errors
+
+<h2 id="oxygen">Oxygen XML Editor</h2>
+<p align="justify">Install the program "Oxygen XML Editor":https://www.oxygenxml.com/ on your computer or laptop. If you are a student or intern working on the CAFYR project, you will receive a license key for this program. Do not share this key with anyone. You can also annotate your file in "Sublime Text":https://www.sublimetext.com/ but you need Oxygen XML Editor to regularly check your file for errors.</p>
+
+<p align="justify">To link your annotation file to the CAFYR schema, follow these steps:</p>
+# open your annotation file in Oxygen XML Editor
+# navigate to Document > Schema > Associate Schema
+# click the folder icon in the top right corner of the pop-up screen
+# navigate to your local folder containing 'CAFYRschema.rng'
+# click 'Open', then 'OK'
+# check your document for errors by clicking the 'Validate' icon in the toolbar (the icon looks like a page with a red tick across it)
+
+If any errors or problems show up at this stage, contact "PhD1":https://github.com/WHaverals/CAFYR/wiki/About/.
+
+<p align="justify">Note that it is best not to move the schema file or your annotation file while working on it as the referencing works with an absolute path. If you do move either of these files, you will need to re-associate your schema.</p>
+<br />
+You are all set for the next step: "filling in the header":https://github.com/lgeybels/CAFYR-wiki/wiki/Annotation:-header/ of your file.
