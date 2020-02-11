@@ -26,7 +26,7 @@ This is a list of the documents you receive at the start of your annotation assi
 # click 'Open', then 'OK'
 # check your document for errors by clicking the 'Validate' icon in the toolbar (the icon looks like a page with a red tick across it)
 
-If any errors or problems show up at this stage, contact "PhD1":https://github.com/WHaverals/CAFYR/wiki/About/.
+If any errors or problems show up at this stage, contact "PhD1":https://github.com/lgeybels/CAFYR-wiki/wiki/About/.
 
 <p align="justify">Note that it is best not to move the schema file or your annotation file while working on it as the referencing works with an absolute path. If you do move either of these files, you will need to re-associate your schema.</p>
 <br />
