@@ -11,7 +11,7 @@ e.g. ROWLING_harrypotterandthephilosophersstone_1997.xlsx or VANLEEUWEN_iep_1996
 <h2 id="data">Entering data</h2>
 
 <p align="justify">Each column (apart from the first, 'id') should only be filled in when the information is clearly stated in the text. Each feature can be filled out as 'not mentioned' in case the information is not given or if you are not sure about something. Note that some of the information will not be available to you the first time a character appears in the text and that you may have to come back to the list to update it.</p>
-<p align="justify">If you come across a character that belongs in a category that is not listed in the drop-down menu but you think it is relevant to be more specific in light of the research, please consult the "PI":https://github.com/lgeybels/CAFYR-wiki/wiki/About/ or "PhD1":https://github.com/lgeybels/CAFYR-wiki/wiki/About/.</p>
+<p align="justify">If you come across a character that belongs in a category that is not listed in the drop-down menu but you think it is relevant to be more specific in light of the research, please consult the "PI":https://github.com/lgeybels/CAFYR-wiki/wiki/Contact#pi or "PhD1":https://github.com/lgeybels/CAFYR-wiki/wiki/Contact#phd1.</p>
 
 <h3 id="id">id</h3>
 <p align="justify">When a character appears for the first time, as either a speaker or a subject, create an id in the first column. The id consists of only one string, all <strong>lower case</strong>, <strong>without whitespaces</strong>: in the case of an individual character this is preferably the name by which the character is best known. This will also be the id with which you tag this character in the text. It can be:</p>
