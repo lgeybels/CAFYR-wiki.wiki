@@ -11,13 +11,13 @@ The header consists of four blocks of meta information:
 <h2 id="title">Title and publication</h2>
 <p align="justify">In this section, we record information about the *annotation process*.</p>
 
-<pre><code><title xml:id="xxx">xxxtitle+initials annotatorxxx</title></code></pre>
+<pre><code><title xml:id="xxx">xxx</title></code></pre>
 
 <p align="justify">Enter the title twice, both after 'id' and between the title-tags. This should match the name of your document (without .xml) and consist of the author’s last name (in all caps), the title of the book (all lowercase) and the year of first publication, separated by underscores.</p>
 e.g. <code><title xml:id="PULLMAN_northernlights_1995">PULLMAN_northernlights_1995</title></code>
 <br />
 
-<pre><code><author ref="#xml:idxxx">xxxname authorxxx</author></code></pre>
+<pre><code><author ref="#xml:idxxx">xxx</author></code></pre>
 
 <p align="justify">Enter the author’s initials (in capitals) after #xml:id and enter the author’s full name between the author-tags.</p>
 e.g. <code><author ref="#xml:idIM">Ian McEwan</author></code>
