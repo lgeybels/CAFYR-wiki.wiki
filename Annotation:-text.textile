@@ -25,7 +25,7 @@ On this page, you will find a step-by-step guide to annotating a text.
 * An attribute always has a value, in this case it is the name of the character who is speaking
 * The end-tag never contains attributes
 
-For more information about XML, visit the "TEI-website":https://tei-c.org/ and their "page":https://tei-c.org/release/doc/tei-p5-doc/en/html/SG.html/ on using XML.
+For more information about XML, visit the "TEI-website":https://tei-c.org/ and their "page":https://www.tei-c.org/release/doc/tei-p5-doc/en/html/SG.html on using XML.
 
 <h2 id="speech">Annotating direct, indirect and reported speech</h2>
 <p align="justify">The base text you receive for your annotation should already include tags for <b>direct and indirect speech</b>. Note that this preannotation may contain mistakes; it is only as good as the quality of the digital text available. When you notice such a mistake, please correct it. Texts with first or third-person narration are annotated differently in terms of speech.</p>
