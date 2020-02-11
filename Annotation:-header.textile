@@ -1,0 +1,156 @@
+<p align="center"><img width="500" alt="manual_flow" src="https://user-images.githubusercontent.com/56082290/72443688-f9065380-37ae-11ea-802f-9534d032c967.png"></p>
+
+<p align="justify">The TEI header contains information about the annotation process and the original book. The sections that need to be filled out are marked with 'xxx'. Do not change or delete any of the other sections in the header unless this guide states otherwise. Examples on what needs to be entered for every line are in the document itself and a detailed overview can be found below.</p>
+
+The header consists of four blocks of meta information:
+# <a href="#title">Title and publication</a>
+# <a href="#series">Series and source</a>
+# <a href="#author">Author</a>
+# <a href="#various">Various</a>
+
+<h2 id="title">Title and publication</h2>
+<p align="justify">In this section, we record information about the *annotation process*.</p>
+
+<pre><code><title xml:id="xxx">xxxtitle+initials annotatorxxx</title></code></pre>
+
+<p align="justify">Enter the title twice, both after 'id' and between the title-tags. This should match the name of your document (without .xml) and consist of the author’s last name (in all caps), the title of the book (all lowercase) and the year of first publication, separated by underscores.</p>
+e.g. <code><title xml:id="PULLMAN_northernlights_1995">PULLMAN_northernlights_1995</title></code>
+<br />
+
+<pre><code><author ref="#xml:idxxx">xxxname authorxxx</author></code></pre>
+
+<p align="justify">Enter the author’s initials (in capitals) after #xml:id and enter the author’s full name between the author-tags.</p>
+e.g. <code><author ref="#xml:idIM">Ian McEwan</author></code>
+<br />
+
+<pre><code><name>xxx</name></code></pre>
+
+<p align="justify">Enter your own name.</p>
+e.g. <code><name>Vanessa Joosen</name></code>
+<br />
+
+<pre><code><date>xxx</date></code></pre>
+
+<p align="justify">Enter the final date of annotation. You’ll have to fill this out after you’ve finished the annotation.</p>
+e.g. <code><date>19/10/2018</date></code>
+
+<h2 id="series">Series and source</h2>
+<p align="justify">In this section of the header, you enter information that relates to the orignal text.</p>
+
+<pre><code><seriesStmt>
+<title>xxx</title>
+<biblScope unit="volume">xxx</biblScope>
+</seriesStmt></code></pre>
+
+<p align="justify">First check if your book is part of a series. If it is, enter the series info. If it is not, delete this section instead of filling it out.</p>
+e.g. for Harry Potter and the Philosopher’s Stone
+<code><title>Harry Potter</title></code>
+<code><biblScope unit="volume">1</biblScope></code>
+<br />
+
+<pre><code><title>xxx</title></code></pre>
+
+<p align="justify">Enter the title of the book and, if applicable, the subtitle.</p>
+e.g. <code><title>Harry Potter and the Philosopher’s Stone</title></code>
+<br />
+
+<pre><code><author key="#xml:idxxx">xxx</author></code></pre>
+
+<p align="justify">Enter the author’s information again. This should correspond to the info about the author in the title statement.</p>
+e.g. <code><author key="#xml:idIM">Ian McEwan</author></code>
+<br />
+
+<pre><code><editor>xxx</editor></code></pre>
+
+<p align="justify">If an editor if listed, enter his/her name here. If not, delete this line.</p>
+e.g. <code><editor>John Smith</editor></code>
+<br />
+
+<pre><code><respStmt>
+<resp>illustrator</resp>
+<name>xxx</name>
+</respStmt></code></pre>
+
+<p align="justify">If the book contains illustrations, fill in the illustrator’s name. If you cannot find it, write 'unknown' instead of a name. If there are no illustrations, delete this section.</p>
+e.g. <code><name>Joke van Leeuwen</name></code>
+<br />
+
+<pre><code><date>xxx</date></code></pre>
+
+<p align="justify">Use the Excel file ‘Corpus ERC’ to enter the year of first publication. If this information is not included in the file, use the Dutch "Centraal Bestand Kinderboeken":http://picarta.pica.nl/xslt/DB=3.34/SET=1/TTL=1/ (Central Database of Children’s Books). This holds entries for most English books and all books in Dutch.</p>
+e.g. <code><date>2017</date></code>
+<br />
+
+<pre><code><pubPlace>xxx</pubPlace></code></pre>
+
+<p align="justify">Check the "Centraal Bestand Kinderboeken":http://picarta.pica.nl/xslt/DB=3.34/SET=1/TTL=1/ to enter the place of first publication. This information can often be found by looking up the city of the headquarters of the original publisher.</p>
+e.g. <code><pubPlace>Amsterdam</pubPlace></code>
+<br />
+
+<pre><code><idno type="ISBN">xxx</idno></code></pre>
+
+<p align="justify">Enter the ISBN number (preferably the ISBN-13) without hyphens or whitespace. You can often find this in the original text document.</p>
+e.g. <code><idno type="ISBN">9780751563603</idno></code>
+
+<h2 id="author">Author</h2>
+<p align="justify">The following sections of the header contain more details about the author.</p>
+
+<pre><code><person xml:id="xxxx">
+<persName>xxx</persName></code></pre>
+
+<p align="justify">Make sure this matches the information that you have already filled in above (twice).</p>
+e.g. <code><person xml:id="JKR"></code>
+<code><persName>J.K. Rowling</persName></code>
+<br />
+
+<pre><code><birth>xxx</birth></code></pre>
+
+<p align="justify">Look up the author’s year of birth in the Excel file ‘Corpus ERC’. If this information is not included in the file, look it up on the internet (use only reliable sources).</p>
+e.g. <code><birth>1952</birth></code>
+<br />
+
+<pre><code><age when="0001" value="0">xxx at the date of publication (xxx)</age></code></pre>
+
+<p align="justify">Look up this information in the Excel file ‘Corpus ERC’. If this information is not included in the file, calculate the age of the author in the year of publication. We will not be looking at the specific month in which a book was published, or an author had their birthday, so simply calculate this as follows: year of publication minus year of birth (e.g. 2018 – 1977 = 41). Note that you have to fill in this information in the tag text as well as in the attribute values (replace '0001' and '0').</p>
+* 'when' refers to the date of publication
+* 'value' refers to the age of the author at that time
+
+e.g. <code><age when="2018" value="41">41 at the date of publication (2018)</age></code>
+<br />
+
+<pre><code><sex value="xxx">xxx</sex></code></pre>
+
+<p align="justify">Enter the author’s sex (in a binary system)</p>
+e.g. <code><sex value="F">female</sex></code> or <code><sex value="M">male</sex></code>
+<br />
+
+<pre><code><nationality key="xxx">xxx</nationality></code></pre>
+
+<p align="justify">Look up this information in the Excel file ‘Corpus ERC’. For the author’s nationality, we use country codes BE (Belgisch), NL (Nederlands), and UK (British).</p>
+e.g. <code><nationality key="UK">British</nationality></code>
+
+<h2 id="various">Various</h2>
+Finally, we record some more metainformation about the book.
+
+<pre><code><age>xxx</age></code></pre>
+
+<p align="justify">Enter the age of the book’s intended reader. This reader as labelled as 'conceptual' because it does not refer to a real person. To determine the intended reader’s minimal age you first check the Excel file ‘Corpus ERC’. If this information is not included in the file, check your book. If there is an age (e.g. 8+) mentioned, use that one (8). If not, look up your book in "Centraal Bestand Kinderboeken":http://picarta.pica.nl/xslt/DB=3.34/SET=1/TTL=1/. If there is an age range listed, use the lowest number that you find there.</p>
+e.g. <code><age>7</age></code>
+<br />
+
+<pre><code><language ident="xxx"></language></code></pre>
+
+<p align="justify">Enter either "ENG" for English books or "NL" for books in Dutch.</p>
+e.g. <code><language ident="ENG"></language></code>
+<br />
+
+<pre><code><term>xxx</term></code></pre>
+
+<p align="justify">There are two term-tags to fill in. In the first one, you enter the book’s genre by choosing one of the following: realism, fantasy, historical novel, adventure. Determine this by checking the "Centraal Bestand Kinderboeken":http://picarta.pica.nl/xslt/DB=3.34/SET=1/TTL=1/ or judge the genre yourself after finishing the annotation.</p>
+e.g. <code><term>fantasy</term></code>
+<p align="justify">In the second tag-set, you fill in the place of the book in the author’s oeuvre. Check the Excel file ‘Corpus ERC’ to determine this. Here you choose one of the following: debut (for the first book), early work (first ten years after debut), middle work (11-30 years after debut), late work (30+ years after debut), final book (only for authors who have died).</p>
+e.g. for Anne Fine: debut (1978) – early work (1978-1988) – middle work (1989-2008) – late work (2008 – present)
+e.g. <code><term>early work</term></code>
+<br />
+
+After entering all the information in the header, you can continue to the next step: "annotating the text":https://github.com/lgeybels/CAFYR-wiki/wiki/Annotation:-text/.
