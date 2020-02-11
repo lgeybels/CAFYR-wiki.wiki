@@ -1,0 +1,29 @@
+<h2>Constructing Age For Young Readers</h2>
+
+<p align="justify">CAFYR unites four smaller projects that all study a different aspect of age and children’s literature. In addition to the characters and the explicit reflections on age, the team studies the age of the author, the age of the intended reader and the age of the real reader, each time in relation to age in the book. In the final stage, we compare our findings with other media for children.</p>
+
+<h3 align="center">Age of the author</h3>
+<p align="center"><img width="50" alt="author-sign" src="https://user-images.githubusercontent.com/56082290/71588911-754c3600-2b23-11ea-9c53-2127c6df490a.png"></p>
+
+<p align="justify">Do young authors write differently about a given age category than younger authors? Do they choose different subjects or other kinds of characters as they grow older? Here we explore the oeuvres of authors with a long writing career, who either made their debut at a young age and/or continued publishing into old age.</p>
+
+<h3 align="center">Age of the intended reader</h3>
+<p align="center"><img width="50" alt="plus-8" src="https://user-images.githubusercontent.com/56082290/71589061-db38bd80-2b23-11ea-8b5a-a26f084b1ee2.png"></p>
+
+<p align="justify">This part of the project examines works by authors who write for different audiences, such as children and adults, or children in different age categories. It is obvious that they adapt their style and content, but how exactly do they do so?</p>
+
+<h3 align="center">Age of the real reader</h3>
+<p align="center"><img width="50" alt="study" src="https://user-images.githubusercontent.com/56082290/71589063-dbd15400-2b23-11ea-8d8b-3982034f705a.png"></p>
+
+<p align="justify">The CAFYR researchers explore whether readers in various stages in life read and interpret books differently. Does age play a part in the themes and feelings that people stress in their reading experience or the characters that they favour or dislike?</p>
+
+<h3 align="center">Age in other media</h3>
+<p align="center"><img width="50" alt="movie-roll" src="https://user-images.githubusercontent.com/56082290/71589060-db38bd80-2b23-11ea-8bc1-aad94ae0c1c6.png"></p>
+
+<p align="justify">We test our findings in children’s literature in other media as well. Does the construction of age change when books are adapted for television and film? How do these media use visual language to convey age? And do we notice an effect of changes in the audience, for example in the dual audience of the family film?</p>
+
+<h2>European Research Council</h2>
+The CAFYR project is funded by the "European Research Council":https://erc.europa.eu/.
+
+<h2>Footnotes</h2>
+Icons made by "Freepik":https://www.flaticon.com/authors/freepik/ from "www.flaticon.com":https://www.flaticon.com/
