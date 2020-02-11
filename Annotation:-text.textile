@@ -1,0 +1,101 @@
+<p align="center"><img width="500" alt="manual_flow" src="https://user-images.githubusercontent.com/56082290/72444103-babd6400-37af-11ea-8ba0-e4890afb57a3.png"></p>
+
+On this page, you will find a step-by-step guide to annotating a text.
+
+<p align="justify">In this stage, we</p>
+# identify and add information to passages of direct, indirect or reported <a href="#speech">speech</a>
+# identify and add information to passages in texts that give a <a href="#meta">metareflection</a> on a specific age or stage of life
+# identify all <a href="#char">character references</a>.
+
+<p align="justify">If you are not familiar with <abbr title="Text Encoding Initiative"><span class="caps">TEI</span></abbr> markup language, please read the first segment of this page on <a href="#basic">TEI basics</a>. If you are familiar with annotating texts using TEI, you can continue on to <a href="#speech">part 1</a> on annotating speech.
+
+<h2 id="basic">TEI basics</h2>
+<h3>Why do we tag?</h3>
+<p align="justify">There are many digital tools that can analyse plain text, such as found in a .txt file. The information gathered from this basic form of digital texts, however, is relatively limited; for example, when a text refers to "London" without providing context, the computer analysing this text will not be able to distinguish between the capital of England and the city in Ontario with the same name. When we want to answer more specific questions about a text concerning details about characters, we first need to add an extra layer of information to that text.</p>
+
+<h3>How do we tag?</h3>
+<p align="justify">The added layer of information transforms a plain text to a <strong>TEI document</strong>.</p>
+<blockquote>[TEI']s purpose is to provide guidelines for the creation and management in digital form of every type of data created and used by researchers in the Humanities, such as source texts, manuscripts, archival documents, ancient inscriptions, and many others.[1]</blockquote>
+<p align="justify">To create a TEI document, the encoding language <abbr title="extensible markup language"><span class="caps">XML</span></abbr> is used. This language formats features of a text, or word, as tags which indicate functions or semantics. For example, where a simple word processor (e.g. Microsoft Word) would display an underlined word like <u>this</u>, XML formats the same function like <code><u>this</u></code>.</p>
+* The symbols < and > mark the start and end of tags
+* A tag can take one of two forms: a start-tag (<code><u></code>), which indicates the point at which an element starts, or an end-tag (<code></u></code>), which indicated the end of that element[2]
+
+<p align="justify">Tags are not used solely to encode layout, but also to add extra information to words, sentences, paragraphs, etc. One of the tags used in the CAFYR-project is the said-tag, which we use to identify fragments of text that are part of characters' dialogue. When these tags are added to an entire text, digital tools can distinguish between the voice of the narrator and the speech instances of the fictional characters. Extra data may be added to a tag in the form of attribute specifications. Not only can a fragment of text be identified as the direct speech of a character, but an attribute can specify for example which character is speaking, which would look like this: <code><said who="marie">I like coconuts.</said></code></p>
+* A tag always begins with a name, followed by optional attributes
+* An attribute always has a value, in this case it is the name of the character who is speaking
+* The end-tag never contains attributes
+
+For more information about XML, visit the "TEI-website":https://tei-c.org/ and their "page":https://tei-c.org/release/doc/tei-p5-doc/en/html/SG.html/ on using XML.
+
+<h2 id="speech">Annotating direct, indirect and reported speech</h2>
+<p align="justify">The base text you receive for your annotation should already include tags for <b>direct and indirect speech</b>. Note that this preannotation may contain mistakes; it is only as good as the quality of the digital text available. When you notice such a mistake, please correct it. Texts with first or third-person narration are annotated differently in terms of speech.</p>
+
+<table style="width:100%"><tr><td><h3>Third-person</h3>
+<p align="justify">In case of a story told from a third-person perspective, we distinguish direct from indirect speech. All text from the narrator is considered to be <b>indirect</b> speech, while text uttered by characters (most of the time marked by quotation marks) is tagged as <b>direct</b> speech. For example:</p>
+<code><said direct="false">His aunt was back outside the door.</said><said direct="true" who="xxx">‘Are you up yet?’</said><said direct="false">she demanded.</said><said direct="true" who="xxx">‘Nearly,’</said><said direct="false">said Harry.</said></code>[3]
+<p align="justify">Breakdown of this annotated passage:</p>
+* <code><said direct="false"></code>: indication of indirect speech
+* <code><said direct="true" who="xxx"></code>
+** <code><said direct="true"</code>: indication of direct speech
+** <code>who="xxx"></code>: identity of the speaker, expressed with an id (see the page on compiling a "character list":https://github.com/lgeybels/CAFYR-wiki/wiki/Annotation:-character-list#id)
+<br />
+
+<h3>First-person</h3>
+<p align="justify">In this case <b>no indirect</b> speech is tagged. Consider all descriptions as direct speech from the narrator. Use the id ‘narrator’ for these tags even if the narrator is a character in the story. Add the id to the character list; all information of the narrating character may be copied to the id ‘narrator’. Direct speech of this character is to be tagged with the id of the character itself as are all references to this character. For example:</p>
+<code><said direct="true" who="narrator">At that time <rs ref="toda">I</rs> never thought it was somewhere else. It was always somewhere else, except where <rs ref="toda dad">we</rs> lived. Everyone could pronounce <rs ref="toda">my</rs> name without difficulty.</said></code>[4]</td></tr></table>
+
+<p align="justify">As you go through the text, change xxx to the correct character id (see compile a "character list":https://github.com/lgeybels/CAFYR-wiki/wiki/Annotation:-character-list/). In case there are multiple characters talking simultaneously, it is possible to tag more than one speaker, like this: <code><said direct="true" who="fred george"></code>. In some cases, you will have to manually add tags for direct speech, for example when a <b>letter</b> is included in the story. Letters are considered to be direct speech of the character who wrote the letter.</p>
+
+<h3>Reported speech</h3>
+<p align="justify"><b>Reported speech</b> is more difficult to tag automatically and has to be manually added by the annotator. Any passage that paraphrases something said by a different character than the one speaking (or different from the narrator in the case of indirect speech) is considered to be reported speech. For this type of speech we use a <code><said></code> tag including the attribute <code>@ana</code> with the value <code>#reported</code>. For example:</p>
+<code><said direct="true" who="draco">‘Think my name’s funny, do you? No need to ask who you are. My father told me <said ana="#reported" who="lucius">all the Weasleys have red hair, freckles and more children than they can afford.’</said></said></code>[5]
+
+<p align="justify">Note that the reported speech tag is enclosed in the direct speech tag of 'draco'. The first end tag corresponds to the reported speech tag and the second to the direct speech tag.</p>
+
+<h2 id="meta">Annotating metareflections on age or life stage</h2>
+<p align="justify"><b>Metareflections</b> are clear statements given by a narrator or character, e.g.</p>
+<p align="justify">“Children do not have a house of their own yet,” the doorman said. “It belongs to their parents.”[6]</p>
+<p align="justify">The information that needs to be added to this type of passage is the following: which specific age or life stage is being discussed?</p>
+<code><said direct=”true” who=”doorman”><seg about=”child”>“Children do not have a house of their own yet,”</seg></said></code>
+
+<p align="justify">Breakdown of the components in this annotation:</p>
+* <code><seg about=”child”></code>: indication of age/life stage discussed
+** <code>child</code>: id of the age/life stage according to the "age model":https://github.com/lgeybels/CAFYR-wiki/wiki/Annotation:-character-list#model
+* <code></seg></said></code>: closing tags
+
+<h2 id="char">Annotating character references</h2>
+<p align="justify">In our annotation method all references to characters need to be tagged with their corresponding character. These references can take the shape of:</p>
+* Characters’ names (first, last, full, nicknames, ...)
+* Pronouns
+* Nouns that refer to characters, such as boy / girl, aunt / uncle, people, ... (tag <b>only</b> the noun <b>without</b> its unit or possible adjectives)
+
+<p align="justify">To identify these character references we us the <code><rs></code> tag (rs stands for referencing string in TEI), including the attribute <code>@ref</code>. As you work your way through the text, change the value of <code>@ref</code> to the correct character id. When we add this stage of the annotation process to the example given for direct and indirect speech, it looks as follows:</p>
+<code><said direct="false"><rs ref="harry10">His</rs> <rs ref="petunia">aunt</rs> was back outside the door.</said></code>
+<code><said direct="true" who="petunia">‘Are <rs ref="harry10">you</rs> up yet?’</said></code>
+<code><said direct="false"><rs ref="petunia">she</rs> demanded.</said></code>
+<code><said direct="true" who="harry10">‘Nearly,’</said></code>
+<code><said direct="false">said <rs ref="harry10">Harry</rs>.</said></code>
+<p align="justify">In case there is a reference to multiple characters (they, their, we, ...), it is possible to tag more than one character, like this: <code><rs ref="vernon petunia">Dursleys</rs></code>. Do this only for a maximum of three characters, e.g. not an entire family.</p>
+
+<p align="justify"><i>In the pre-annotated version of your text, most pronouns are automatically tagged (with the default character value 'xxx'). If you come across other pronouns as well as characters’ names and nouns referring to characters, you can use the Find and Replace function in Oxygen to tag all instances of these words/names. Make sure F+R is set to ‘whole words only’ before executing the following process:</i></p><table style="width:100%"><tr><td><i>Find: yeh</i></td><td><i>Replace: &lt;rs ref=”xxx”&gt;yeh&lt;/rs&gt;</i></td></tr>
+<tr><td><i>Find: Harry</i></td><td><i>Replace: &lt;rs ref=”harry”&gt;Harry&lt;/rs&gt;</i></td></tr></table><p align="justify"><i>Note that not all pronouns or nouns refer to a character in the story; they can also refer to objects or very fleeting side-characters that are not worth tagging. You may have to delete several tags.</i></p>
+
+<table style="width:100%"><tr><td><h3>Special cases</h3><p align="justify">Je: this special case occurs most often in Dutch texts, where ‘je’ is used as a general pronoun. In these instances, ‘je’ does not need to be tagged. (e.g. ‘Dat deed je ook niet als je net ontsnapt was.’ and ‘Honden huilen verderop in het veld en katten janken naast je voordeur.’) This also occurs in English with ‘you’, although it seems to be less frequent.</p>
+<p align="justify">Professions or other characterizing groups: you do not need to tag the profession of a character nor the social group he or she belongs to (e.g. do not tag ‘builder’ in the following sentence: <code>Bob was a builder and he had his own tv-show.</code>)</p></td></tr></table>
+
+<p align="justify">After reading through this part of the manual, but before starting your own annotation assignment, head over to the page on "commonly made mistakes":https://github.com/lgeybels/CAFYR-wiki/wiki/Annotation:-common-mistakes/ while annotating a text. Reading through some examples of often-made mistakes will save you a lot of time correcting your task!</p>
+
+<p align="justify">When you have finished your annotation, go to the "last stage":https://github.com/lgeybels/CAFYR-wiki/wiki/Annotation:-checks/ to look for errors and add some final information.</p>
+
+<h2>Footnotes</h2>
+fn1. Source: Burnard, L. <i>What is the Text Encoding Initiative?</i> Marseille: OpenEdition Press, 2014.
+
+fn2. A third kind of tag, the composite tag, merges these two forms.
+
+fn3. Source: Rowling, J.K. <i>Harry Potter and the Philosopher’s Stone</i>, chapter 2.
+
+fn4. Source: translation from Van Leeuwen, Joke <i>Toen mijn vader een struik werd</i>, chapter 1. Our translation. Original text: "Ik dacht in die tijd nooit dat het daar ergens anders was. Het was overal ergens anders, behalve waar we woonden. Iedereen kon zonder moeite mijn naam uitspreken."
+
+fn5. Source: Rowling, J.K. <i>Harry Potter and the Philosopher’s Stone</i>, chapter 6.
+
+fn6. Source: Van Leeuwen, Joke <i>Maar ik ben Frederik, zei Frederik</i>, p16. Our translation. Original text: "Kinderen hebben nog geen eigen huis," zei de portier. "Dat is van hun ouders."
