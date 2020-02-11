@@ -1,0 +1,33 @@
+If you wish to contribute to the project or have any remarks, please contact <a href="mailto:cafyr@uantwerpen.be">cafyr@uantwerpen.be</a>. We will get back to you as soon as possible.
+
+<h3 align="center">Vanessa Joosen - <abbr title="Primary Investigator"><span class="caps">PI</span></abbr></h3>
+<p align="center"><img width="150" alt="author-sign" src="https://user-images.githubusercontent.com/56082290/72727399-1c544880-3b8b-11ea-88df-cccd06fd3805.png"></p>
+
+<p align="justify">"Vanessa Joosen":https://www.uantwerpen.be/en/staff/vanessa-joosen/?_ga=2.50507691.326358778.1579508623-841005638.1579508623/ is an associate professor of English literature and children’s literature at the University of Antwerp. She is the author of, among others, <i>Critical and Creative Perspectives on Fairy Tales</i> (Wayne State University Press, 2011), which won an ALA Choice Award for Outstanding Academic Publication, and co-editor of <i>Grimm’s Tales Around the Globe</i> (2014), for which she and Gillian Lathey received the ChLA Honour Award for edited book.</p>
+<p align="justify">Vanessa Joosen’s most recent research focuses on the intersections between age studies and children’s literature, which has resulted in the edited volume <i>Connecting Childhood and Old Age in Popular Media</i> (University of Mississippi Press, 2018) and the monograph <i>Adulthood in Children’s Literature</i> (Bloomsbury, 2018). In 2018, she was awarded an ERC Starting Grant for the project Constructing Age for Young Readers (CAFYR), where she and her research team will use methods from genetic criticism, digital humanities and reader-response theory to study age in children’s books.</p>
+<p align="justify">As the Primary Investigator, Vanessa is in contact with authors and publishers to collect digital files for the primary corpus of the project. She is also in charge of organising a workshop on using digital text analysis for children's literature research. She supervises the annotation process, the collocation and quantitative analyses conducted on the resulting data and the interviews for the reader-response study, as well as aiding in the preparation of this empirical part of the project. In the last stage of the CAFYR research, she will conduct qualitative analyses of selected primary titles and media adaptations.</p>
+
+<h3 align="center">Wouter Haverals - <abbr title="First Post-Doctoral Researcher"><span class="caps">PD1</span></abbr></h3>
+<p align="center"><img width="150" alt="author-sign" src="https://user-images.githubusercontent.com/56082290/72727502-59b8d600-3b8b-11ea-8942-8746aa929763.png"></p>
+<p align="justify">"Wouter Haverals":https://www.uantwerpen.be/en/staff/wouter-haverals/</p>
+<p align="justify">As the First Post-Doctoral Researcher, Wouter aids the PI in supervising the annotation process. Being the most tech-savvy member of the team, he takes the lead in the digital text analysis and conducts collocation and quantitative analyses together with PhD1.</p>
+
+<!-- <h3 align="center">Frauke Pauwels - <abbr title="Second Post-Doctoral Researcher"><span class="caps">PD2</span></abbr></h3>
+<p align="center"><img width="150" alt="author-sign" src="https://user-images.githubusercontent.com/56082290/72727509-5cb3c680-3b8b-11ea-97c6-f4aef15472a1.png"></p>
+<p align="justify">"Frauke Pauwels":https://www.uantwerpen.be/en/staff/frauke-pauwels/ is a children's literature researcher at the University of Antwerp. Her PhD research is focused on the representation of scientists and STEM, along with identity construction and active citizenship, in fictional and nonfictional children's literature.</p>
+<p align="justify">As the Second Post-Doctoral Researcher, Frauke [...]</p>
+-->
+
+<h3 align="center">Lindsey Geybels - <abbr title="First Doctoral Researcher"><span class="caps">PhD1</span></abbr></h3>
+<p align="center"><img width="150" alt="author-sign" src="https://user-images.githubusercontent.com/56082290/72727364-06468800-3b8b-11ea-8d8e-e5d0dcf46390.png"></p>
+<p align="justify">"Lindsey Geybels":https://www.uantwerpen.be/en/staff/lindsey-geybels/ is a PhD student at the University of Antwerp and part of the ERC-funded project Constructing Age For Young Readers led by Vanessa Joosen. Her research focuses on the influence that the age of the intended reader has on the construction of age in fiction for children and young adults. For this study, she uses digital tools to look into the work of crosswriters.</p><p align="justify">As the First Doctoral Researcher, Lindsey is in charge of developing and maintaining the annotation manual used by team members and contributors to the project. Together with the RA, she converts the primary corpus to standardised digital texts and, in a later stage, pre-annotated documents. She encodes metadata and primary text of a part of the corpus and aids PD1 in conducting collocation and quantitative analyses. In the last stage of the CAFYR project, she will conduct qualitative analyses of selected primary titles.</p>
+
+<h3 align="center">Leander Duthoy - <abbr title="Second Doctoral Researcher"><span class="caps">PhD2</span></abbr></h3>
+<p align="center"></p>
+<p align="justify">Leander Duthoy is a PhD student working on the ERC-funded project Constructing Age For Young Readers. He has a BA in education (English/history) from Odisee University College, and an MA in English Literature and Linguistics from the University of Antwerp, where he helped organize the 2019 edition of the Children's Literature Summer School. His areas of interest include children’s literature, age studies, intertextuality and reader-response research.</p>
+<p align="justify">As the Second Doctoral Researcher, Leander conducts empirical reader-response research; he organises semi-structured interviews and focus-group discussions as qualitative methods of data collection. In  the first stage of his study, he prepares interviews and selects participants and data.</p>
+
+<h3 align="center">Lien Goris - <abbr title="Research Assistant"><span class="caps">RA</span></abbr></h3>
+<p align="center"></p>
+<p align="justify">"Lien Goris":https://www.uantwerpen.be/en/staff/lien-goris/</p>
+<p align="justify">As the Research Assistant, Lien is in charge of compiling the primary corpus of the project. She collects and standardises the largest part of the 600 children's books the CAFYR research team aims to analyse. Lien also supervises the interns working on the project and assists in encoding metadata and primary text.</p>
