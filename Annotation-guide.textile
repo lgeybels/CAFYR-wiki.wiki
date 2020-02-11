@@ -1,0 +1,11 @@
+<p align="center"><img width="500" alt="manual_flow" src="https://user-images.githubusercontent.com/56082290/72442549-06bad980-37ad-11ea-99f3-c718a5928213.png"></p>
+
+<p align="justify">If you run through the pages as ordered below, you should be well equipped to start your annotation. The pages can also be used individually as a reference guide after attending a tutorial session given by one of the team members.</p>
+
+# "Setup":https://github.com/lgeybels/CAFYR-wiki/wiki/Annotation:-setup
+# "Header":https://github.com/lgeybels/CAFYR-wiki/wiki/Annotation:-header
+# "Text":https://github.com/lgeybels/CAFYR-wiki/wiki/Annotation:-text
+# "Character list":https://github.com/lgeybels/CAFYR-wiki/wiki/Annotation:-character-list
+# "Post-annotation checks":https://github.com/lgeybels/CAFYR-wiki/wiki/Annotation:-checks
+
+# "Common mistakes":https://github.com/lgeybels/CAFYR-wiki/wiki/Annotation:-common-mistakes
