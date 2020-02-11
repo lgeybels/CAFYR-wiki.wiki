@@ -1,0 +1,14 @@
+<img width="1113" alt="Screenshot 2019-12-30 at 15 57 23" src="https://user-images.githubusercontent.com/56082290/71587689-f94fef00-2b1e-11ea-8977-58645b62a873.png">
+
+Welcome to the *CAFYR* wiki-page. Constructing Age For Young Readers is a research project that studies how age is constructed in children's literature and whether fiction for young readers can contribute to intergenerational dialogue. We explore what age norms British, Dutch and Flemish children's books convey. For more information on the project, visit our "website":http://cafyr.uantwerpen.be/ or "about page":https://github.com/WHaverals/CAFYR/wiki/About/.
+
+This wiki is the main source of documentation for *contributers* to the CAFYR project. If you are interested in contributing, do not hesitate to "contact":https://github.com/WHaverals/CAFYR/wiki/Contact/ us.
+
+h2. Contents
+
+* "About":https://github.com/WHaverals/CAFYR/wiki/About/: more information on the CAFYR project
+* "Annotation guide":https://github.com/WHaverals/CAFYR/wiki/Annotation-guide/: a detailed manual for annotating books
+
+h3. Contact
+
+Go to our "contact page":https://github.com/WHaverals/CAFYR/wiki/Contact/ to find out how you can get in touch.
