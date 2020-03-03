@@ -1,0 +1,9 @@
+<code><rs ref="robin27">Robin’s</rs> muscles were now begging for mercy, <rs ref="robin27">her</rs> palms beginning to blister beneath the gloves.</code>
+
+<h1 align="center"><strong>correct!</strong></h1>
+
+<p align="justify">The possessive abbreviation ’s is always included in the rs-tag.</p>
+
+<br/>
+<br/>
+Return to "quiz":https://github.com/lgeybels/CAFYR-wiki/wiki/Annotation%3A-common-mistakes#quiz
