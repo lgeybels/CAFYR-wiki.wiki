@@ -11,7 +11,7 @@ This is a list of the documents you receive at the start of your annotation assi
 * *character list* (.xlsx): empty apart from a table heading
 * *schema* (.rng): contains all rules your annotated file should adhere to
 * *logbook* (.docx): a questionnaire to fill out during or after the annotation process
-* *corpus file* (.xlsx): an overview of the CAFYR corpus that includes information needed to fill in the header
+* optional: *corpus file* (.xlsx): an overview of the CAFYR corpus that includes information needed to fill in the header
 * optional: *original text* (.txt or .pdf): a plain text or pdf version of the book you will be annotating
 * optional: *tester script* (.py): a python script interns and team members use to check their finished annotation for errors
 
