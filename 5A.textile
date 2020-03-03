@@ -1,0 +1,9 @@
+<code><rs ref="robin27">Robin’s</rs> mobile, which was switched to silent, vibrated in <rs ref="robin27">her</rs> pocket. <rs ref="robin27">She</rs> was waiting for an important call, but it was only a text from an unknown number.</said><said direct="true" who="matthew27"><rs ref="matthew27">I</rs> know <rs ref="robin27">you</rs>’ve blocked <rs ref="matthew27">my</rs> phone, but <rs ref="matthew27">I</rs> need to meet <rs ref="robin27">you</rs>. An urgent situation’s come up and it’s to <rs ref="robin27">your</rs> advantage as much as <rs ref="matthew27">mine</rs> to sort it out. <rs ref="matthew27">Matt</rs></said></code>
+
+<h1 align="center"><strong>correct!</strong></h1>
+
+<p align="justify">Text such as emails, letters or text messages are considered to be direct speech of the character who wrote it.</p>
+
+<br/>
+<br/>
+Return to "quiz":https://github.com/lgeybels/CAFYR-wiki/wiki/Annotation%3A-common-mistakes#quiz
