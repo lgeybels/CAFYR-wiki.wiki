@@ -1,6 +1,6 @@
 <code><said direct="true" who="sam30s">‘Don’t like <rs ref="cormoran37 robin27 sam30s">our</rs> chances if <rs ref="kinvara30s">she</rs> lets them oot,’</said></code>
 
-<h2 align="center">correct!</h2>
+<h1 align="center">correct!</h1>
 
 <p align="justify">Animals are not tagged unless they are anthropomorphised. Remove the tag if it is pre-annotated but make sure you do not remove pronoun itself.</p>
 
