@@ -2,5 +2,5 @@
 
 <h1 align="center"><strong>correct!</strong></h1>
 
-<p align="justify">While 'Ye' is not a standard pronoun and is thus not preannotated, you need to manually add an rs-tag to this word.</p>
+<p align="justify">While 'Ye' is not a standard pronoun and is thus not pre-annotated, you need to manually add an rs-tag to this word.</p>
 
