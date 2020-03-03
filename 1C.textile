@@ -1,6 +1,6 @@
 <code><said direct="true" who="sam30s">‘Ye’ll need to get out of it, Strike.’</said></code>
 
-<h2 align="center">wrong</h2>
+<h1 align="center">wrong</h1>
 
 <p align="justify">‘Ye’ is not pre-annotated because it is not a standard pronoun, but you need to manually add an rs-tag to this word. You also need to tag the name 'Strike' as it refers to a character.</p>
 
