@@ -4,3 +4,6 @@
 
 <p align="justify">While 'Ye' is not a standard pronoun and is thus not pre-annotated, you need to manually add an rs-tag to this word.</p>
 
+<br/>
+<br/>
+Return to "quiz":https://github.com/lgeybels/CAFYR-wiki/wiki/Annotation%3A-common-mistakes#quiz
