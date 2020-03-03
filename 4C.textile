@@ -1,0 +1,9 @@
+<code><rs ref="chiswell60s">Jasper</rs> didn’t see how they could be traced to <rs ref="chiswell60s">him</rs>, but <rs ref="jimmy30s">Jimmy</rs> said <rs ref="jimmy30s">he</rs> could prove they were.</code>
+
+<h1 align="center"><strong>wrong</strong></h1>
+
+<p align="justify">Be aware of instances of reported speech. Reported speech relays what a character who is not currently speaking has said somewhere in the past. The tag starts after 'said' or, in many cases, 'said that'.</p>
+
+<br/>
+<br/>
+Return to "quiz":https://github.com/lgeybels/CAFYR-wiki/wiki/Annotation%3A-common-mistakes#quiz
