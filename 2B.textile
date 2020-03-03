@@ -1,6 +1,6 @@
 <code><said direct="true" who="sam30s">‘Don’t like <rs ref="cormoran37 robin27 sam30s">our</rs> chances if <rs ref="kinvara30s">she</rs> lets <rs ref="xxx">them</rs> oot,’</said></code>
 
-<h2 align="center">wrong</h2>
+<h1 align="center">wrong</h1>
 
 <p align="justify">If you think a pre-annotated pronoun should not be tagged, do not leave it like this. Remove the tag but make sure you do not remove pronoun itself.</p>
 
