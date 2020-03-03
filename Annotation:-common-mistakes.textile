@@ -1,5 +1,5 @@
 On this page, you will find an overview of commonly made mistakes while annotating a text. Take your time to read through them before starting your own assignment.
-At the bottom of the page you can find a link to an online <a href="#quiz">quiz</a> to test your insight into the material.
+At the bottom of the page you can find a short <a href="#quiz">quiz</a> to test your insight into the material.
 
 <h2>Common mistakes</h2>
 
@@ -32,4 +32,40 @@ At the bottom of the page you can find a link to an online <a href="#quiz">quiz<
 * <p>adjectives in rs-tags</p><p align="justify">Adjectives are not a part of the reference to a character. These words will be linked to the character with different digital tools.</p><strong>nay</strong>: <code><rs ref="kreacher">old elf</rs></code><br/><strong>yay</strong>: <code>old <rs ref="kreacher">elf</rs></code>
 
 <h2 id="quiz">Quiz</h2>
-<p align="justify"><strong>Coming soon!</strong></p>
+<p align="justify">What follows is a short quiz if you wish to test your knowledge of the annotation manual before you start your assignment. Click the fragment you think is annotated correctly in each of the five multiple-choice questions. All text used in the quiz is taken from Robert Galbraith's novel <i>Lethal White</i>.</p>
+
+<strong>Question 1</strong>
+
+"<code><said direct="true" who="sam30s">‘<rs ref="cormoran37">Ye</rs>’ll need to get out of it, <rs ref="cormoran37">Strike</rs>.’</said></code>":https://github.com/lgeybels/CAFYR-wiki/wiki/1A
+
+"<code><said direct="true" who="sam30s">‘Ye’ll need to get out of it, <rs ref="cormoran37">Strike</rs>.’</said></code>":https://github.com/lgeybels/CAFYR-wiki/wiki/1B
+
+"<code><said direct="true" who="sam30s">‘Ye’ll need to get out of it, Strike.’</said></code>":https://github.com/lgeybels/CAFYR-wiki/wiki/1C
+
+<strong>Question 2</strong>: about two dogs barking from inside a house
+
+"<code><said direct="true" who="sam30s">‘Don’t like <rs ref="cormoran37 robin27 sam30s">our</rs> chances if <rs ref="kinvara30s">she</rs> lets <rs ref="labrador terrier">them</rs> oot,’</said></code>":https://github.com/lgeybels/CAFYR-wiki/wiki/2A
+
+"<code><said direct="true" who="sam30s">‘Don’t like <rs ref="cormoran37 robin27 sam30s">our</rs> chances if <rs ref="kinvara30s">she</rs> lets <rs ref="xxx">them</rs> oot,’</said></code>":https://github.com/lgeybels/CAFYR-wiki/wiki/2B
+
+"<code><said direct="true" who="sam30s">‘Don’t like <rs ref="cormoran37 robin27 sam30s">our</rs> chances if <rs ref="kinvara30s">she</rs> lets them oot,’</said></code>":https://github.com/lgeybels/CAFYR-wiki/wiki/2C
+
+<strong>Question 3</strong>
+
+"<code><rs ref="robin27">Robin’s</rs> muscles were now begging for mercy, <rs ref="robin27">her</rs> palms beginning to blister beneath the gloves.</code>":https://github.com/lgeybels/CAFYR-wiki/wiki/3A
+
+"<code><rs ref="robin27">Robin</rs>’s muscles were now begging for mercy, <rs ref="robin27">her</rs> palms beginning to blister beneath the gloves.</code>":https://github.com/lgeybels/CAFYR-wiki/wiki/3B
+
+<strong>Question 4</strong>: about gallows manufactured in Jasper Chiswell's name
+
+"<code><rs ref="chiswell60s">Jasper</rs> didn’t see how they could be traced to <rs ref="chiswell60s">him</rs>, but <rs ref="jimmy30s">Jimmy</rs> said <said ana="#reported" who="jimmy30s"><rs ref="jimmy30s">he</rs> could prove they were.</code>":https://github.com/lgeybels/CAFYR-wiki/wiki/4A
+
+"<code><rs ref="chiswell60s">Jasper</rs> didn’t see how they could be traced to <rs ref="chiswell60s">him</rs>, but <said ana="#reported" who="jimmy30s"><rs ref="jimmy30s">Jimmy</rs> said <rs ref="jimmy30s">he</rs> could prove they were.</said></code>":https://github.com/lgeybels/CAFYR-wiki/wiki/4B
+
+"<code><rs ref="chiswell60s">Jasper</rs> didn’t see how they could be traced to <rs ref="chiswell60s">him</rs>, but <rs ref="jimmy30s">Jimmy</rs> said <rs ref="jimmy30s">he</rs> could prove they were.</code>":https://github.com/lgeybels/CAFYR-wiki/wiki/4C
+
+<strong>Question 5</strong>
+
+"<code><rs ref="robin27">Robin’s</rs> mobile, which was switched to silent, vibrated in <rs ref="robin27">her</rs> pocket. <rs ref="robin27">She</rs> was waiting for an important call, but it was only a text from an unknown number.</said><said direct="true" who="matthew27"><rs ref="matthew27">I</rs> know <rs ref="robin27">you</rs>’ve blocked <rs ref="matthew27">my</rs> phone, but <rs ref="matthew27">I</rs> need to meet <rs ref="robin27">you</rs>. An urgent situation’s come up and it’s to <rs ref="robin27">your</rs> advantage as much as <rs ref="matthew27">mine</rs> to sort it out. <rs ref="matthew27">Matt</rs></said></code>":https://github.com/lgeybels/CAFYR-wiki/wiki/5A
+
+"<code><rs ref="robin27">Robin’s</rs> mobile, which was switched to silent, vibrated in <rs ref="robin27">her</rs> pocket. <rs ref="robin27">She</rs> was waiting for an important call, but it was only a text from an unknown number. <rs ref="matthew27">I</rs> know <rs ref="robin27">you</rs>’ve blocked <rs ref="matthew27">my</rs> phone, but <rs ref="matthew27">I</rs> need to meet <rs ref="robin27">you</rs>. An urgent situation’s come up and it’s to <rs ref="robin27">your</rs> advantage as much as <rs ref="matthew27">mine</rs> to sort it out. <rs ref="matthew27">Matt</rs></said></code>":https://github.com/lgeybels/CAFYR-wiki/wiki/5B
