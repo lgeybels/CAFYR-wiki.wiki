@@ -1,0 +1,9 @@
+<code><said direct="true" who="geordie">“The <rs ref="stephen">kid with the knife</rs>’s not <rs ref="davie geordie">our</rs> mate,”</said></code>
+
+<h1 align="center"><strong>wrong</strong></h1>
+
+<p align="justify">References to characters should be tagged as short as possible and do not include articles, adjectives or descriptions.</p>
+
+<br/>
+<br/>
+Return to "quiz":https://github.com/lgeybels/CAFYR-wiki/wiki/Annotation%3A-common-mistakes#quiz
