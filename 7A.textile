@@ -2,7 +2,7 @@
 
 <h1 align="center"><strong>correct!</strong></h1>
 
-<p align="justify">References to characters cannot be imbedded.</p>
+<p align="justify">References to characters cannot be embedded.</p>
 
 <br/>
 <br/>
