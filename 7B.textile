@@ -2,7 +2,7 @@
 
 <h1 align="center"><strong>wrong</strong></h1>
 
-<p align="justify">References to characters should not be embedded. The character 'stephen' is referred to with only the word 'pal' (including the possessive 's).</p>
+<p align="justify">References to characters should not be embedded. The character 'stephen' is referred to with only the word 'pal' (including the possessive 's). The character 'stephenmum' is referred to with only the word 'mother'.</p>
 
 <br/>
 <br/>
