@@ -1,0 +1,9 @@
+<code><rs ref="stephen"><rs ref="davie">Your</rs> pal’s</rs> <rs ref="stephenmum">mother</rs> has been very ill, <rs ref="davie">Davie</rs>.</code>
+
+<h1 align="center"><strong>wrong</strong></h1>
+
+<p align="justify">References to characters should not be embedded. The character 'stephen' is referred to with only the word 'pal' (including the possessive 's).</p>
+
+<br/>
+<br/>
+Return to "quiz":https://github.com/lgeybels/CAFYR-wiki/wiki/Annotation%3A-common-mistakes#quiz
