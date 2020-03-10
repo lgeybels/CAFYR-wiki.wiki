@@ -32,7 +32,7 @@ At the bottom of the page you can find a short <a href="#quiz">quiz</a> to test 
 * <p>adjectives in rs-tags</p><p align="justify">Adjectives are not a part of the reference to a character. These words will be linked to the character with different digital tools.</p><strong>nay</strong>: <code><rs ref="kreacher">old elf</rs></code><br/><strong>yay</strong>: <code>old <rs ref="kreacher">elf</rs></code>
 
 <h2 id="quiz">Quiz</h2>
-<p align="justify">What follows is a short quiz if you wish to test your knowledge of the annotation manual before you start your assignment. Click the fragment you think is annotated correctly in each of the five multiple-choice questions. All text used in the quiz is taken from Robert Galbraith's novel <i>Lethal White</i>.</p>
+<p align="justify">What follows is a short quiz if you wish to test your knowledge of the annotation manual before you start your assignment. Click the fragment you think is annotated correctly in each of the five multiple-choice questions. Questions 1-5 feature text taken from Robert Galbraith's novel <i>Lethal White</i>. Questions 6 and 7 feature text taken from David Almond's novel <i>Clay</i>.</p>
 
 <strong>Question 1</strong>
 
@@ -69,3 +69,15 @@ At the bottom of the page you can find a short <a href="#quiz">quiz</a> to test 
 "<code><rs ref="robin27">Robin’s</rs> mobile, which was switched to silent, vibrated in <rs ref="robin27">her</rs> pocket. <rs ref="robin27">She</rs> was waiting for an important call, but it was only a text from an unknown number.</said><said direct="true" who="matthew27"><rs ref="matthew27">I</rs> know <rs ref="robin27">you</rs>’ve blocked <rs ref="matthew27">my</rs> phone, but <rs ref="matthew27">I</rs> need to meet <rs ref="robin27">you</rs>. An urgent situation’s come up and it’s to <rs ref="robin27">your</rs> advantage as much as <rs ref="matthew27">mine</rs> to sort it out. <rs ref="matthew27">Matt</rs></said></code>":https://github.com/lgeybels/CAFYR-wiki/wiki/5A
 
 "<code><rs ref="robin27">Robin’s</rs> mobile, which was switched to silent, vibrated in <rs ref="robin27">her</rs> pocket. <rs ref="robin27">She</rs> was waiting for an important call, but it was only a text from an unknown number. <rs ref="matthew27">I</rs> know <rs ref="robin27">you</rs>’ve blocked <rs ref="matthew27">my</rs> phone, but <rs ref="matthew27">I</rs> need to meet <rs ref="robin27">you</rs>. An urgent situation’s come up and it’s to <rs ref="robin27">your</rs> advantage as much as <rs ref="matthew27">mine</rs> to sort it out. <rs ref="matthew27">Matt</rs></said></code>":https://github.com/lgeybels/CAFYR-wiki/wiki/5B
+
+<strong>Question 6</strong>
+"<code><said direct="true" who="geordie">“The <rs ref="stephen">kid</rs> with the knife’s not <rs ref="davie geordie">our</rs> mate,”</said></code>":https://github.com/lgeybels/CAFYR-wiki/wiki/6A
+
+"<code><said direct="true" who="geordie">“The <rs ref="stephen">kid with the knife</rs>’s not <rs ref="davie geordie">our</rs> mate,”</said></code>":https://github.com/lgeybels/CAFYR-wiki/wiki/6B
+
+<strong>Question 7</strong>
+"<code><rs ref="davie">Your</rs> <rs ref="stephen">pal’s</rs> <rs ref="stephenmum">mother</rs> has been very ill, <rs ref="davie">Davie</rs>.</code>":https://github.com/lgeybels/CAFYR-wiki/wiki/7A
+
+"<code><rs ref="stephenmum"><rs ref="stephen"><rs ref="davie">Your</rs> pal’s</rs> mother</rs> has been very ill, <rs ref="davie">Davie</rs>.</code>":https://github.com/lgeybels/CAFYR-wiki/wiki/7B
+
+"<code><rs ref="stephen"><rs ref="davie">Your</rs> pal’s</rs> <rs ref="stephenmum">mother</rs> has been very ill, <rs ref="davie">Davie</rs>.</code>":https://github.com/lgeybels/CAFYR-wiki/wiki/7C
