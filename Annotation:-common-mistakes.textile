@@ -32,7 +32,7 @@ At the bottom of the page you can find a short <a href="#quiz">quiz</a> to test 
 * <p>adjectives in rs-tags</p><p align="justify">Adjectives are not a part of the reference to a character. These words will be linked to the character with different digital tools.</p><strong>nay</strong>: <code><rs ref="kreacher">old elf</rs></code><br/><strong>yay</strong>: <code>old <rs ref="kreacher">elf</rs></code>
 
 <h2 id="quiz">Quiz</h2>
-<p align="justify">What follows is a short quiz if you wish to test your knowledge of the annotation manual before you start your assignment. Click the fragment you think is annotated correctly in each of the five multiple-choice questions. Questions 1-5 feature text taken from Robert Galbraith's novel <i>Lethal White</i>. Questions 6 and 7 feature text taken from David Almond's novel <i>Clay</i>.</p>
+<p align="justify">What follows is a short quiz if you wish to test your knowledge of the annotation manual before you start your assignment. Click the fragment you think is annotated correctly in each of the five multiple-choice questions. Questions 1-5 feature quotes from Robert Galbraith's novel <i>Lethal White</i>. Questions 6 and 7 feature quotes from David Almond's novel <i>Clay</i>.</p>
 
 <strong>Question 1</strong>
 
