@@ -48,7 +48,7 @@ For more information about XML, visit the "TEI-website":https://tei-c.org/ and t
 
 <h3>Reported speech</h3>
 <p align="justify"><b>Reported speech</b> is more difficult to tag automatically and has to be manually added by the annotator. Any passage that paraphrases something said by a different character than the one speaking (or different from the narrator in the case of indirect speech) is considered to be reported speech. For this type of speech we use a <code><said></code> tag including the attribute <code>@ana</code> with the value <code>#reported</code>. For example:</p>
-<code><said direct="true" who="draco">‘Think my name’s funny, do you? No need to ask who you are. My father told me <said ana="#reported" who="lucius">all the Weasleys have red hair, freckles and more children than they can afford.’</said></said></code>[5]
+<code><said direct="true" who="draco">‘Think my name’s funny, do you? No need to ask who you are. My father told me <said ana="#reported" who="lucius">all the Weasleys have red hair, freckles and more children than they can afford.</said>’</said></code>[5]
 
 <p align="justify">Note that the reported speech tag is enclosed in the direct speech tag of 'draco'. The first end tag corresponds to the reported speech tag and the second to the direct speech tag.</p>
 
