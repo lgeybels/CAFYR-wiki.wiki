@@ -16,7 +16,7 @@ This is a list of the documents you receive at the start of your annotation assi
 * optional: *tester script* (.py): a python script interns and team members use to check their finished annotation for errors
 
 <h2 id="oxygen">Oxygen XML Editor</h2>
-<p align="justify">Install the program "Oxygen XML Editor":https://www.oxygenxml.com/ on your computer or laptop. If you are a student or intern working on the CAFYR project, you will receive a license key for this program. Do not share this key with anyone. You can also annotate your file in "Sublime Text":https://www.sublimetext.com/ but you need Oxygen XML Editor to regularly check your file for errors.</p>
+<p align="justify">Install version 20.1 of the program "Oxygen XML Editor":https://www.oxygenxml.com/xml_editor/software_archive_editor.html on your computer or laptop. If you are a student or intern working on the CAFYR project, you will receive a license key for this program. Do not share this key with anyone. You can also annotate your file in "Sublime Text":https://www.sublimetext.com/ but you need Oxygen XML Editor to regularly check your file for errors.</p>
 
 <p align="justify">To link your annotation file to the CAFYR schema, follow these steps:</p>
 # open your annotation file in Oxygen XML Editor
