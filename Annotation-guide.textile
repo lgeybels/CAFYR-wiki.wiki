@@ -8,4 +8,4 @@
 # "Character list":https://github.com/lgeybels/CAFYR-wiki/wiki/Annotation:-character-list
 # "Post-annotation checks":https://github.com/lgeybels/CAFYR-wiki/wiki/Annotation:-checks
 
-# "Common mistakes":https://github.com/lgeybels/CAFYR-wiki/wiki/Annotation:-common-mistakes
+You might also want to check out the page on "commonly-made mistakes":https://github.com/lgeybels/CAFYR-wiki/wiki/Annotation:-common-mistakes before starting your annotation as it will answer some questions you might encounter.
