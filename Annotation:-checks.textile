@@ -7,7 +7,7 @@
 ** <code>="x</code> (occurs when you forgot to replace ‘xxx’ or inserted the character id somewhere in the default values)
 If any results show up, you should correct these instances.
 # Do one final error-check by clicking the Validate icon (paper with a check mark) on the toolbar (or alternatively use Document → Validate → Validate).
-# Also, do not forget to fill in the last date of annotation and possibly genre in the header and to go over your character list one final time to set all unknown features to ‘not mentioned’.
+# Also, do not forget to fill in the last date of annotation and possibly genre in the header and to go over your character list one final time to set unknown features (in the columns gender and ethnicity) to ‘not mentioned’.
 
 <p align="justify">If you are a student, you can now hand in your annotated document and character list. If you are an intern or permanent member of the research team, please also run the tester script that you received. To do this, the tester.py document, your annotation document, and character list all need to be in the same folder on your computer. Start the Terminal or Command Prompt of your computer, navigate to the folder (cd path/name) and run the script using the following command: <code>python tester.py --xml=title.xml --excel=titel.xslx</code>. The output should include a, possibly empty, list with ‘outstanding issues’, a list with ‘alphabetically sorted who-attributes’ and a list with ‘alphabetically sorted ref-attributes’. In the first list, you can find any ids that have typos and ids used in the annotated document that are not included in the character list. Go back to your annotation or character list to fix these issues.</p>
 
